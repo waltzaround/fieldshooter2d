@@ -2,10 +2,6 @@ import { Sidebar } from "@/components/sidebar"
 import { Header } from "@/components/header"
 import BlurText from "./components/BlurText";
 import Orb from './components/Orb';
-import { LineChart, DollarSign, ArrowUpRight, ArrowDownRight, Clock, Briefcase } from "lucide-react";
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { useState } from "react";
 
 // Extend Window interface to include our custom property
 declare global {
@@ -15,8 +11,6 @@ declare global {
 }
 
 function App() {
-  const [activeTab, setActiveTab] = useState("overview");
-
   const handleAnimationComplete = () => {
     console.log('Animation completed!');
   };
